@@ -7,7 +7,7 @@ Always use strict mode in your JavaScript code to avoid unexpected behavior and 
 ## Naming Convention
 
 - **Class Names**: UpperCamelCase
-- **Function Names**: lowerCamelCase
+
 - **Variables**: lowerCamelCase
 - **Constants**: UPPER_CASE_UNDERSCORE_SEPARATED
 - **Variable Names**
