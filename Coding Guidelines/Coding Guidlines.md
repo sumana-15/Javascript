@@ -2,7 +2,7 @@
 
 ## Use Strict Mode
 
-Always use strict mode in your JavaScript code 
+Always use strict mode in your JavaScript code to avoid unexpected behavior and catch common coding mistakes. 
 
 ## Naming Convention
 
