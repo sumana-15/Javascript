@@ -42,7 +42,7 @@ Always use strict mode in your JavaScript code to avoid unexpected behavior and 
 
 ## Statements
 
-- Limit one statement .
+- Limit one statement per line.
 - Use semicolons for statement termination.
 - Remove duplicate statements.
 - Use ternary operators for simple conditional statements.
