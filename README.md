@@ -20,9 +20,6 @@ We've taken everything you enjoy about this repository and made it **10x better*
 
 <br/>
 
-<a href="https://simplyjavascript.com/">
-  <img src="https://img.shields.io/badge/Start_Learning-SimplyJavaScript.com-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Start Learning"/>
-</a>
 
 <br/><br/>
 
@@ -42,9 +39,6 @@ This repository includes: ❤️ Complete JavaScript Learning Material 🙏
 
 ## One should only have self-confidence; life can start from anywhere
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/aer096d3vD4rYVsgNn/giphy.gif" width="400" alt="Keep Working, Keep Going"/>
-</div>
 
 
 ## 📚 [_JavaScript Syllabus_](./Syllabus/Syllabus.md/)
