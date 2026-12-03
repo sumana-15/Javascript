@@ -17,7 +17,7 @@ Always use strict mode in your JavaScript code to avoid unexpected behavior and 
 
 ## Guidelines for Functions
 
-- Use Arrow Functions: Use arrow functions instead of traditional function expressions to write shorter, more concise code.
+- Use Arrow Functions: 
 - Document functions with inputs, outputs, and potential errors.
 - Keep documentation up-to-date with code changes.
 - No documentation required for getters and setters.
