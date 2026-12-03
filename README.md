@@ -1,10 +1,6 @@
 # The Ultimate JavaScript Learning Repository
 
-<div align="center">
 
-<a href="https://simplyjavascript.com/">
-  <img src="https://simplyjavascript.com/image/simplyjavascript-logo.webp" alt="SimplyJavaScript" width="280"/>
-</a>
 
 ### 🚀 A Better Way to Learn JavaScript
 
