@@ -940,7 +940,7 @@ You need to write the following commands on the terminal screen(in vscode) so th
 Go to the project directory
 
 ```bash
-  cd learnjavascript
+  cd Javascrip
 ```
 
  ## Contributing
