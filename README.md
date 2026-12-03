@@ -4,7 +4,7 @@
 
 ### 🚀 A Better Way to Learn JavaScript
 
-**Love this repo? You'll love [SimplyJavaScript.com](https://simplyjavascript.com/) even more!**
+
 
 We've taken everything you enjoy about this repository and made it **10x better** on our website.
 
