@@ -944,7 +944,7 @@ If you feel awesome and want to support us in a small way, please consider starr
 You need to write the following commands on the terminal screen(in vscode) so that you can run this project locally.
 
 ```bash
-  git clone "https://github.com/sajidhamdard/learnjavascript.git"
+  git clone "https://github.com/sumana-15/Javascript.git"
 ```
 
 Go to the project directory
@@ -968,43 +968,3 @@ In general, we follow the "fork-and-pull" Git workflow.
 6. Repeat step 3(3) above
 7. Push your work back up to your fork
 8. Submit a Pull request so that we can review your changes
-
-## Contributors
-
-Thank you to the people who have already contributed:
-
-<a href="https://github.com/sajidhamdard/learnjavascript/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=sajidhamdard/learnjavascript" />
-</a>
-
-## Forkers
-
-[![Forkers repo roster for @sajidhamdard/learnjavascript](https://reporoster.com/forks/sajidhamdard/learnjavascript)](https://github.com/sajidhamdard/learnjavascript/network/members)
-
-## Stargazers
-
-[![Stargazers repo roster for @sajidhamdard/learnjavascript](https://reporoster.com/stars/sajidhamdard/learnjavascript)](https://github.com/sajidhamdard/learnjavascript/stargazers)
-
-## Maintainers
-
-- [Sajid](https://github.com/sajidhamdard) - **Sajid Ali Khan** (author)
-  
-## License
-
-Released under [MIT](/LICENSE.md) by [@sajidhamdard](https://github.com/sajidhamdard).
-
----
-
-## 🔗 Let's Connect
-
-<div align="center" id="badges">
-  <a href="https://www.linkedin.com/in/sajid-sj/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://www.youtube.com/@EasyCodingBySajid">
-    <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
-  </a>
-  <a href="https://instagram.com/sajid_aaloo">
-    <img src="https://img.shields.io/badge/Instagram-green?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
-  </a>
-</div>
