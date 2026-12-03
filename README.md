@@ -10,7 +10,7 @@ We've taken everything you enjoy about this repository and made it **10x better*
 
 ✅ **Well-Organized** — Topics structured in a clear, logical learning path so you never feel lost.
 
-✅ **Easy to Understand** 
+✅ **Easy to Understand** — Written in simple, human-friendly language with real-world examples.
 
 ✅ **Beautiful Reading Experience** — No more scrolling through `.md` files — enjoy a clean, modern interface.
 
